@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
-**YottaFlex AI Learning Recommendation Engine** is an end-to-end, local-first platform that calculates temporal-safe learner skill mastery, strictly enforces prerequisite gates, and delivers explainable activity recommendations with transparent reason codes.
+ **AI Learning Recommendation Engine** is an end-to-end, local-first platform that calculates temporal-safe learner skill mastery, strictly enforces prerequisite gates, and delivers explainable activity recommendations with transparent reason codes.
 
 Key capabilities:
 1. **Deterministic Telemetry Generation**: Generates 10 relational entities from small development cohorts up to **500,000 attempts** using fixed seed `20261022` with 100% SHA-256 reproducibility.
